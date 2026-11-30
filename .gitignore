@@ -1,0 +1,4 @@
+# Lo que Git no tiene que versionar
+*.log
+*.zip
+.env
