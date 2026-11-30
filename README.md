@@ -5,3 +5,4 @@ Repositorio de práctica del curso de Git y abapGit
 
 - Git y GitHub desde cero
 - abapGit: versionar código ABAP
+- Git en la terminal
