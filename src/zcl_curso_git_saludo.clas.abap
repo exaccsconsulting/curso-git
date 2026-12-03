@@ -8,7 +8,7 @@ ENDCLASS.
 
 CLASS zcl_curso_git_saludo IMPLEMENTATION.
   METHOD saludar.
-    rv_texto = |Buen día, { iv_nombre }!|.
+    rv_texto = |Buen día, { iv_nombre }! Bienvenidos al curso.|.
   ENDMETHOD.
 ENDCLASS.
 
